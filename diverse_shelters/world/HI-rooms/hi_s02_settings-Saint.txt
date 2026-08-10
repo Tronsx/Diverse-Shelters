@@ -3,14 +3,13 @@ DangerType: Blizzard
 CeilingDrips: 0
 RainIntensity: 0.173913
 RumbleIntensity: 0.173913
-WaveSpeed: 0.4997846
-WaveLength: 0.956414
-WaveAmplitude: 0.008695646
+WaveSpeed: 0.5008879
+WaveLength: 0.9995561
+WaveAmplitude: 2.70032E-07
 SecondWaveLength: 1
 SecondWaveAmplitude: 0.0001
 BkgDroneVolume: 0
 Palette: 0
-PlacedObjects: BrokenShelterWaterLevel><468.0244><253.1985><, ShelterBhvrManager><70.05268><268.2826><-150~85~True~False~4~False~3~6~20~40~60~120~120~120~False, ShelterBhvrPlacedDoor><468.9993><589.95><0^-1, ShelterBhvrSpawnPosition><512.0931><341.3759><, ShelterBhvrSpawnPosition><391.4429><310.6971><, ShelterBhvrSpawnPosition><596.1959><335.7902><, 
-AmbientSounds: SPOT><Basic Mech.ogg><720.6788><158.4104><0.1956522><1><472.6788><460.4104><-41.35535><-46.35535><0><0.4478262, 
-FadePalette: 8, 0.2826087
+PlacedObjects: BrokenShelterWaterLevel><485.0244><267.1985><, ShelterBhvrManager><70.05268><268.2826><, ShelterBhvrPlacedDoor><468.9993><589.95><0^-1, ShelterBhvrSpawnPosition><495.0931><320.3759><, ShelterBhvrSpawnPosition><353.4429><319.6971><, ShelterBhvrSpawnPosition><589.1959><306.7902><, 
+AmbientSounds: SPOT><Basic Mech.ogg><720.6788><158.4104><0.1956522><0.9413043><462.6788><681.4104><-5.355347><-97.35535><0><0.4478262, OMNI><SO_WAT-ProperDrips.ogg><722.8664><52.14885><0.25><1.567391, SPOT><SO_NAT-Fire.ogg><307.248><437.7><0.326087><1.645652><561.248><399.7><-42.35535><-46.35535><0><0.1760871, SPOT><so_wat-tapwater.ogg><496.95><266.8063><0.326087><1><661.95><360.8063><-144.3553><-68.35535><0><0.1, 
 WetTerrain: OFF

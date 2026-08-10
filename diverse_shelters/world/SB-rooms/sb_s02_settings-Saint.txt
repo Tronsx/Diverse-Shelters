@@ -8,6 +8,6 @@ SecondWaveLength: 1
 SecondWaveAmplitude: 0.0001
 Palette: 10
 Effects: VoidSpawn-0.01086957-44-92, 
-PlacedObjects: BrokenShelterWaterLevel><627.7184><90.94749><, ShelterBhvrManager><109.8482><269.6198><100~50~False~False~4~False~3~6~20~40~60~120~120~120~False, ShelterBhvrSpawnPosition><552.0503><444.5564><, ShelterBhvrSpawnPosition><693.6><446.1177><, 
+PlacedObjects: BrokenShelterWaterLevel><436.7184><186.9475><, ShelterBhvrManager><109.8482><269.6198><, ShelterBhvrSpawnPosition><354.0503><216.5564><, ShelterBhvrSpawnPosition><512.6><212.1177><, ShelterBhvrSpawnPosition><602.1433><195.3895><, 
 FadePalette: 0, 0.2065217
 WetTerrain: OFF

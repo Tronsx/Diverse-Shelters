@@ -1,3 +1,5 @@
 Palette: 11
 Effects: Darkness-0.2608696-12-72, HeatWave-0.2391304-15-132, 
+PlacedObjects: ShelterBhvrSpawnPosition><601.1794><357.8384><, ShelterBhvrSpawnPosition><527.3629><328.3956><, ShelterBhvrSpawnPosition><452.1018><329.8843><, 
+AmbientSounds: OMNI><AM_IND-Utility02.ogg><741.5453><464.3052><0.25><1, 
 FadePalette: 34, 0.5760869

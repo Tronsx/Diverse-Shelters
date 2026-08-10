@@ -2,13 +2,13 @@ DangerType: Blizzard
 CeilingDrips: 0
 RainIntensity: 0.2717391
 RumbleIntensity: 0.2391304
-WaveSpeed: 0.5000275
-WaveLength: 0.9320515
-WaveAmplitude: 0.01358695
+WaveSpeed: 0.4975987
+WaveLength: 0.9987994
+WaveAmplitude: 1.883248E-07
 SecondWaveLength: 1
 SecondWaveAmplitude: 0.0001
 Palette: 0
-PlacedObjects: BrokenShelterWaterLevel><212.4385><90.5668><, ShelterBhvrManager><685.5997><284.5766><100~50~False~False~4~False~3~6~20~40~60~120~120~120~False, ShelterBhvrSpawnPosition><117.6032><167.8858><, ShelterBhvrSpawnPosition><303.0249><162.9485><, ShelterBhvrSpawnPosition><210.9869><276.9496><, ShelterBhvrSpawnPosition><207.6949><499.7055><, 
+PlacedObjects: BrokenShelterWaterLevel><212.4385><90.5668><, ShelterBhvrManager><685.5997><284.5766><, ShelterBhvrSpawnPosition><122.6032><132.8858><, ShelterBhvrSpawnPosition><305.0249><136.9485><, ShelterBhvrSpawnPosition><210.9869><254.9496><, ShelterBhvrSpawnPosition><207.6949><499.7055><, LightSource><214.3965><189.1138><0.5~Environment~0~100~50~86.60254~1~0~None~0~0, 
 AmbientSounds: OMNI><AM_ENV-Outside.ogg><832.3298><640.8949><0><1, OMNI><AM_ENV-LightWind.ogg><834.3755><566.6558><0><1, OMNI><AM_ENV-WinterTrees.ogg><833.838><492.5704><0.3478261><1, 
 FadePalette: 20, 0.06521739
 WetTerrain: OFF
