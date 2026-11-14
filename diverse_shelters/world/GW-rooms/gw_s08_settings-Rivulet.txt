@@ -1,9 +1,7 @@
-[MERGE]
-Template: GW_SettingsTemplate_Inside
+Template: gw_settingstemplate_inside
 DangerType: Flood
 Clouds: 1
 Effects: Desaturation-0.3043478-36-107, 
-PlacedObjects: BrokenShelterWaterLevel><644.9269><476.6862><, 
+PlacedObjects: BrokenShelterWaterLevel><644.9269><476.6862><, ShelterBhvrSpawnPosition><330.0726><495.4076><, ShelterBhvrSpawnPosition><573.4065><453.3754><, ShelterBhvrSpawnPosition><677.3792><458.3473><, 
 AmbientSounds: OMNI><AM_ENV-WinterTrees.ogg><831.1292><650.8473><0.3913043><0.726087, OMNI><SO_WAT-LilDrips.ogg><653.4498><652.759><0.2391304><1, 
-FadePalette: 10, 0.5, 0.3043478
-[ENDMERGE]
+FadePalette: 10, 0.5
